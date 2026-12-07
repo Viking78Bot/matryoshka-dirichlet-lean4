@@ -1,0 +1,10 @@
+name = "MatryoshkaDirichlet"
+version = "0.1.0"
+defaultTargets = ["MatryoshkaDirichlet"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "MatryoshkaDirichlet"

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "Matryoshka Dirichlet Geometry & Higher-Order Abel-Cesaro Pinchers in Lean 4"
+message: "If you use this Lean 4 library, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: "Shultsev"
+    given-names: "Dmitriy"
+license: Apache-2.0
+version: "0.1.0"
+date-released: "2026-12-07"
+repository-code: "https://github.com/Viking78Bot/matryoshka-dirichlet-lean4"
